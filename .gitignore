@@ -1,0 +1,5 @@
+backups/
+logs/
+config.env
+msmtprc
+.msmtprc
